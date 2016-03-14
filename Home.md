@@ -1,4 +1,5 @@
 ![](http://i63.tinypic.com/2psj04n.jpg)
+
 Projekt aplikacji "my-meeting" - aplikacji do udostępniania swojej lokalizacji z możliwością edycji miejsca docelowego oraz czatem z innymi użytkownikami w czasie rzeczywistym
 
 Zespół:
