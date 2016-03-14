@@ -10,4 +10,6 @@ Zespół:
 
 * Tomasz Mirosz - interakcje przycisków i opcji edycji, optymalizacja 
 
+______________________________________________________________________
+
 Changelog:
