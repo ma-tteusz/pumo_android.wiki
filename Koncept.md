@@ -1,1 +1,1 @@
-![](<"http://pl.tinypic.com?ref=vsdh8w" target="_blank"><img src="http://i63.tinypic.com/vsdh8w.jpg" border="0" ></a>)
+![](http://i63.tinypic.com/vsdh8w.jpg)
